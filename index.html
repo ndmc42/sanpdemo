@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐍 貪食蛇遊戲 Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>🐍 貪食蛇遊戲</h1>
+    <div class="menu" id="menu">
+        <h2>歡迎來到貪食蛇！</h2>
+        <div style="margin-bottom:16px;">
+            <label for="difficulty" style="font-size:1.1em; color:#fff;">選擇難度：</label>
+            <select id="difficulty" style="font-size:1em; margin-left:8px;">
+                <option value="easy">新手 (慢)</option>
+                <option value="medium">中等</option>
+                <option value="hard">困難 (快)</option>
+            </select>
+        </div>
+        <div style="margin-bottom:16px;">
+            <label for="mapSize" style="font-size:1.1em; color:#fff;">地圖範圍：</label>
+            <select id="mapSize" style="font-size:1em; margin-left:8px;">
+                <option value="small">小 (12x12)</option>
+                <option value="medium" selected>中 (20x20)</option>
+                <option value="large">大 (32x32)</option>
+            </select>
+        </div>
+        <button id="startBtn">開始遊戲</button>
+        <div style="margin-top:16px; font-size:1em; color:#aaa;">↑ ↓ ← → 控制方向，P 暫停/繼續</div>
+    </div>
+    <div id="gameArea" style="display:none; flex-direction:column; align-items:center;">
+        <canvas id="gameCanvas"></canvas>
+        <div class="scoreboard">
+            <span>分數：<span id="score">0</span></span>
+            <span>最高分：<span id="highScore">0</span></span>
+            <button class="pause-btn" id="pauseBtn">暫停</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
